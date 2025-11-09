@@ -33,6 +33,6 @@
 | File System  | Supported| Instructions|
 |:---------|:--------:|:---------|
 |VirtualBox Shared Folder|🟩|[[Tunnel through VirtualBox Shared Folder]]
-|WSL|🟩|
+|WSL|🟩|[[Tunnel through WSL]]
 |QEMU|TBA|
 |VMWare Shared Folder|TBA|
