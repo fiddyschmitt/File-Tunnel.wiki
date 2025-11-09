@@ -13,7 +13,7 @@ To do this on Windows:
 ## Run the tunnel
 
 ### Host A
-`ft.exe -w p:\1.dat -r p:\2.dat --dropbox -L 5000:127.0.0.1:22`
+`ft.exe -w p:\1.dat -r p:\2.dat -L 5000:127.0.0.1:22 --dropbox`
 
 ### Host B
 `ft.exe -r p:\1.dat -w p:\2.dat --dropbox`
