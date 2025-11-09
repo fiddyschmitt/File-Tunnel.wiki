@@ -1,14 +1,14 @@
 # Supported File Systems
 
-### Regular file systems
+### Network file systems
 | File System  | Supported| Instructions|
 |:---------|:--------:|:---------|
-|SMB|🟩|
-|NFS|🟩|
+|SMB|🟩|[[Tunnel through SMB]]
+|NFS|🟩|[[Tunnel through NFS]]
 
 <br />
 
-### Cloud Storage file systems
+### Cloud file systems
 | File System  | Supported| Instructions|
 |:---------|:--------:|:---------|
 |S3|🟩|[[Tunnel through S3 buckets]]
