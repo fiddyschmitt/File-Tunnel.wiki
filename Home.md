@@ -23,7 +23,8 @@
 |:---------|:--------:|:---------|
 |RDP|🟩|[[Tunnel through RDP]]|
 |Citrix|🟩|[[Tunnel through Citrix]]
-|FreeRDP|🟩|[[Tunnel through FreeRDP]]
+|FreeRDP client|🟩|[[Tunnel through FreeRDP client]]
+|xrdp|🟩|[[Tunnel through xrdp server]]
 
 <br />
 
