@@ -34,5 +34,3 @@
 |:---------|:--------:|:---------|
 |VirtualBox Shared Folder|🟩|[[Tunnel through VirtualBox Shared Folder]]
 |WSL|🟩|[[Tunnel through WSL]]
-|QEMU|TBA|
-|VMWare Shared Folder|TBA|
