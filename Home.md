@@ -12,7 +12,7 @@
 | File System  | Supported| Instructions|
 |:---------|:--------:|:---------|
 |S3|🟩|[[Tunnel through S3 buckets]]
-|FTP|🟩|[[Tunnel through an FTP server]]
+|FTP|🟩|[[Tunnel through FTP server]]
 |Dropbox|🟨|[[Tunnel through Dropbox]]
 
 <br />
@@ -32,7 +32,7 @@
 
 | File System  | Supported| Instructions|
 |:---------|:--------:|:---------|
-|VirtualBox Shared Folders|🟩|
+|VirtualBox Shared Folder|🟩|[[Tunnel through VirtualBox Shared Folder]]
 |WSL|🟩|
 |QEMU|TBA|
-|VMWare Shared Folders|TBA|
+|VMWare Shared Folder|TBA|
