@@ -1,5 +1,5 @@
 ## Summary
-Citrix exposes local files to the remote host using the `\\client` share. By using that share for a File Tunnel, you can route traffic between the local and remotes hosts.
+Citrix allows access to the client's files using the `\\client` share. By using that share for a File Tunnel, you can route traffic between the local and remotes hosts.
 
 <br/>
 
