@@ -1,5 +1,5 @@
 ## Summary
-FreeRDP exposes local files to the remote host using the `\\tsclient` share. By using that share for a File Tunnel, you can route traffic between the local and remotes hosts.
+RDP server allows access to the client's files using the `\\tsclient` share. By using that share for a File Tunnel, you can route traffic between the local and remotes hosts.
 
 <br/>
 
