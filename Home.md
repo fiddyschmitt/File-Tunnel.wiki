@@ -11,9 +11,9 @@
 ### Cloud Storage file systems
 | File System  | Supported| Instructions|
 |:---------|:--------:|:---------|
-|S3|🟩|[[Tunneling through S3 buckets]]
+|S3|🟩|[[Tunnel through S3 buckets]]
 |FTP|🟩|[[Tunnel through an FTP server]]
-|Dropbox|TBA|
+|Dropbox|🟨 (high latency)|[[Tunnel through Dropbox]]
 
 <br />
 
