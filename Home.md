@@ -23,8 +23,7 @@
 |:---------|:--------:|:---------|
 |RDP|🟩|[[Tunnel through RDP]]|
 |Citrix|🟩|[[Tunnel through Citrix]]
-|Dameware|TBA|
-|FreeRDP|TBA|
+|FreeRDP|🟩|[[Tunnel through FreeRDP]]
 
 <br />
 
