@@ -13,7 +13,7 @@
 |:---------|:--------:|:---------|
 |S3|🟩|[[Tunnel through S3 buckets]]
 |FTP|🟩|[[Tunnel through an FTP server]]
-|Dropbox|🟨 (high latency)|[[Tunnel through Dropbox]]
+|Dropbox|🟨|[[Tunnel through Dropbox]]
 
 <br />
 
@@ -21,8 +21,8 @@
 
 | File System  | Supported| Instructions|
 |:---------|:--------:|:---------|
-|RDP|🟩|
-|Citrix|🟩|
+|RDP|🟩|[[Tunnel through RDP]]|
+|Citrix|🟩|[[Tunnel through Citrix]]
 |Dameware|TBA|
 |FreeRDP|TBA|
 
