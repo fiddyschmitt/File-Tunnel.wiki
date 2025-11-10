@@ -1,5 +1,5 @@
 ## Summary
-Tunneling through S3 buckets works, but the latency is bad (expect around 3 seconds).
+Tunneling through S3 buckets works, but the latency is bad (expect around 3 seconds). Bandwidth however is good - it's enough to stream a 1080P video from Youtube.
 
 ## Setup
 Mount your S3 bucket as a drive letter.
