@@ -4,7 +4,7 @@ Follow these steps use a remote computer's internet connection. Host A will use 
 # Steps
 Choose a desired [file system](https://github.com/fiddyschmitt/File-Tunnel/wiki). In this example we'll use S3.
 
-<img width="1225" height="441" alt="image" src="https://github.com/user-attachments/assets/a3c65d7a-4501-4553-bc18-52198e76638a" />
+<img width="1019" height="356" alt="image" src="https://github.com/user-attachments/assets/3580ac28-c0c5-4c94-aafc-f520c60356c3" />
 
 
 ## Host A
