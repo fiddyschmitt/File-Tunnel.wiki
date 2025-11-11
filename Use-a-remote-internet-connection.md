@@ -17,7 +17,7 @@ Choose a desired [file system](https://github.com/fiddyschmitt/File-Tunnel/wiki)
 - If using Linux: `ssh -D 1080 user@127.0.0.1`
 - If using Windows: Download [simple-proxy](https://github.com/jthomperoo/simple-proxy/releases/latest) and run: `simple-proxy.exe -bind 127.0.0.1 -port 1080`
 ### Start the file tunnel
-- `ft.exe -r p:\1.dat -w p:\2.dat -L --s3`
+- `ft.exe -r p:\1.dat -w p:\2.dat --s3`
 
 ### The tunnel should be online
 <img width="880" height="533" alt="image" src="https://github.com/user-attachments/assets/386581c0-93f1-4ad6-9b34-55cf42302cbc" />
