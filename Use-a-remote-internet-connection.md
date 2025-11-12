@@ -4,7 +4,7 @@ Follow these steps use a remote computer's internet connection. Host A will use 
 # Steps
 Choose a desired [file system](https://github.com/fiddyschmitt/File-Tunnel/wiki). In this example we'll use S3.
 
-<img width="900" height="295" alt="image" src="https://github.com/user-attachments/assets/7933a2ce-016e-4cdf-999a-93e5f576fcb8" />
+<img alt="image" src="https://github.com/user-attachments/assets/7933a2ce-016e-4cdf-999a-93e5f576fcb8" />
 
 ## Host A
 - Run the following command to forward port 5000 to the remote PC.
