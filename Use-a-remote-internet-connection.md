@@ -13,7 +13,7 @@ Choose a desired [file system](https://github.com/fiddyschmitt/File-Tunnel/wiki)
 <img width="502" height="1068" alt="image" src="https://github.com/user-attachments/assets/30309e99-b63e-4efe-84df-104c8749931e" />
 
 ## Host B
-### Run a SOCKS proxy on the local machine.
+### Run a SOCKS proxy.
 - If using Linux: `ssh -D 1080 user@127.0.0.1`
 - If using Windows: Download [simple-proxy](https://github.com/jthomperoo/simple-proxy/releases/latest) and run: `simple-proxy.exe -bind 127.0.0.1 -port 1080`
 ### Start the file tunnel
