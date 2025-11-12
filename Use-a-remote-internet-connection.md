@@ -4,13 +4,13 @@ Follow these steps use a remote computer's internet connection. Host A will use 
 # Steps
 Choose a desired [file system](https://github.com/fiddyschmitt/File-Tunnel/wiki). In this example we'll use S3.
 
-<img width="833" height="295" alt="image" src="https://github.com/user-attachments/assets/7933a2ce-016e-4cdf-999a-93e5f576fcb8" />
+<img width="900" height="295" alt="image" src="https://github.com/user-attachments/assets/7933a2ce-016e-4cdf-999a-93e5f576fcb8" />
 
 ## Host A
 - Run the following command to forward port 5000 to the remote PC.
 - `ft.exe -w p:\1.dat -r p:\2.dat -L 5000:127.0.0.1:1080 --s3`
 - Configure Windows to use a SOCKS proxy:
-<img width="1048" height="858" alt="image" src="https://github.com/user-attachments/assets/b9448fb5-1c27-4216-8cde-0acc2f13b9a7" />
+<img width="502" height="1068" alt="image" src="https://github.com/user-attachments/assets/30309e99-b63e-4efe-84df-104c8749931e" />
 
 ## Host B
 ### Run a SOCKS proxy on the local machine.
