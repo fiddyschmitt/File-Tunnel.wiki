@@ -33,4 +33,5 @@
 | File System  | Supported| Instructions|
 |:---------|:--------:|:---------|
 |VirtualBox Shared Folder|🟩|[[Tunnel through VirtualBox Shared Folder]]
+|Docker|🟩|
 |WSL|🟩|[[Tunnel through WSL]]
