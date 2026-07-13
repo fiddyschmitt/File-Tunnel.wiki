@@ -12,6 +12,7 @@
 | File System  | Supported| Instructions|
 |:---------|:--------:|:---------|
 |S3|🟩|[[Tunnel through S3 buckets]]
+|WebDAV|🟩|[[Tunnel through WebDAV]]
 |FTP|🟩|[[Tunnel through FTP server]]
 |Dropbox|🟨|[[Tunnel through Dropbox]]
 
