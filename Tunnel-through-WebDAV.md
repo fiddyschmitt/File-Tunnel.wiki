@@ -1,5 +1,5 @@
 ## Summary
-As of v3.2.0, File Tunnel can tunnel through a WebDAV server directly - no mounted file share required. Works with Nextcloud/ownCloud, nginx (dav module), IIS, mail.ru Cloud, and most other WebDAV servers.
+File Tunnel can tunnel through a WebDAV server directly - no mounted file share required. Works with Nextcloud/ownCloud, nginx (dav module), IIS, mail.ru Cloud, and most other WebDAV servers.
 
 Latency is typically 0.5 - 2 seconds depending on the server.
 
