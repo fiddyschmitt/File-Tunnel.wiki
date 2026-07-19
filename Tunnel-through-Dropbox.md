@@ -1,19 +1,30 @@
 ## Summary
-Tunneling through Dropbox buckets works, but the latency is terrible (expect around 20 seconds).
+File Tunnel can tunnel through a Dropbox account directly - no mounted file share required.
 
 ## Setup
-Mount your Dropbox as a drive letter.
+Create a Dropbox app to get credentials:
+1. Go to https://www.dropbox.com/developers/apps and click **Create app**.
+2. Choose **Scoped access**, then **App folder** (File Tunnel is confined to its own folder).
+3. On the **Permissions** tab, enable `files.content.read`, `files.content.write` and `files.metadata.read`, then click **Submit**.
+4. On the **Settings** tab, note the **App key** and **App secret**.
+5. Get a refresh token - open this URL (with your app key), click **Allow**, and copy the code shown:
+   `https://www.dropbox.com/oauth2/authorize?client_id=APP_KEY&token_access_type=offline&response_type=code`
+   then exchange the code for the refresh token:
+   `curl https://api.dropboxapi.com/oauth2/token -d code=CODE -d grant_type=authorization_code -u APP_KEY:APP_SECRET`
+   The `refresh_token` in the response is what File Tunnel needs.
 
-To do this on Windows:
-1. Install [RClone](https://rclone.org/) and [WinFsp](http://www.secfs.net/winfsp/)
-1. Configure RClone to access your Dropbox by running: `rclone.exe config`
-1. Mount your Dropbox as a drive letter by running:
-`rclone.exe mount dropbox: P: --vfs-cache-mode writes --poll-interval=1s --dir-cache-time=1s --vfs-write-back 1s --ignore-checksum`
+## Side A
+`.\ft-win-x64.exe --dropbox --app-key <key> --app-secret <secret> --refresh-token <token> -w 1.dat -r 2.dat -L 5000:192.168.1.20:3389`
 
-## Run the tunnel
+This command listens for connections on port 5000. When one is received, it is forwarded through the file tunnel and then onto 192.168.1.20:3389.
 
-### Host A
-`ft.exe -w p:\1.dat -r p:\2.dat -L 5000:127.0.0.1:22 --dropbox`
+## Side B
+`.\ft-win-x64.exe --dropbox --app-key <key> --app-secret <secret> --refresh-token <token> -r 1.dat -w 2.dat`
 
-### Host B
-`ft.exe -r p:\1.dat -w p:\2.dat --dropbox`
+## Options
+| Arg | Purpose |
+|:---------|:---------|
+| `--app-key` / `--app-secret` | Your Dropbox app's key and secret. |
+| `--refresh-token` | The OAuth2 refresh token from setup. |
+
+The credentials can also be supplied via the `FT_DROPBOX_APP_KEY`, `FT_DROPBOX_APP_SECRET` and `FT_DROPBOX_REFRESH_TOKEN` environment variables, to keep them off the command line.
