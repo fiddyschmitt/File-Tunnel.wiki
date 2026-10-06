@@ -9,7 +9,7 @@ SMB network shares allow for high performance file tunnels.
 
 <br/>
 
-Host B
+### Host B
 
 `ft.exe --read "\\server\share\1.dat" --write "\\server\share\2.dat"`
 

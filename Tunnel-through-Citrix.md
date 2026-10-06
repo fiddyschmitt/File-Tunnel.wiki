@@ -1,5 +1,5 @@
 ## Summary
-Citrix allows access to the client's files using the `\\client` share. By using that share for a File Tunnel, you can route traffic between the local and remotes hosts.
+Citrix allows access to the client's files using the `\\client` share. By using that share for a File Tunnel, you can route traffic between the local and remote hosts.
 
 <br/>
 
@@ -14,3 +14,5 @@ Citrix allows access to the client's files using the `\\client` share. By using 
 <br/>
 
 Now on Host A, you can connect to 127.0.0.1:5000 and it will be forwarded to 192.168.1.50:8888
+
+If the tunnel drops out regularly, add `--pace 400` (or higher) to the Host A command.

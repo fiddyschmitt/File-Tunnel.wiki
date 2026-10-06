@@ -1,5 +1,5 @@
 ## Summary
-VirtualBox allows Guest VMs to access to the Host's files using Shared Folders. By using that share for a File Tunnel, you can route traffic between the local and remotes hosts.
+VirtualBox allows Guest VMs to access the Host's files using Shared Folders. By using that share for a File Tunnel, you can route traffic between the local and remote hosts.
 
 <br/>
 
@@ -30,12 +30,12 @@ Ensure Guest Additions are installed (Devices -> Install Guest Additions)
 
 Ensure Guest Additions are installed (Devices -> Install Guest Additions)
 
-`mkdir /mnt/c`
+`sudo mkdir /mnt/c`
 
-`mount -t vboxsf C_DRIVE /mnt/c`
+`sudo mount -t vboxsf C_DRIVE /mnt/c`
 
 `./ft -r "/mnt/c/Temp/1.dat" -w "/mnt/c/Temp/2.dat"`
 
 <br/>
 
-Now on Host A, you can connect to 127.0.0.1:5000 and it will be forwarded to 192.168.1.50:8888
+Now on the VM host, you can connect to 127.0.0.1:5000 and it will be forwarded to 192.168.1.50:8888
