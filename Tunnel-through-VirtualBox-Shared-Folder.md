@@ -39,3 +39,8 @@ Ensure Guest Additions are installed (Devices -> Install Guest Additions)
 <br/>
 
 Now on the VM host, you can connect to 127.0.0.1:5000 and it will be forwarded to 192.168.1.50:8888
+
+<br/>
+
+## Notes
+* A Windows guest can, rarely, freeze while File Tunnel runs there with `--isolated-io`: it stops responding and its CPUs stay busy. That mode opens and closes the tunnel files for every read and write. When Microsoft Defender scans one of them just as File Tunnel opens the next, Windows can spin forever on a request from the Guest Additions' shared folder driver. It's a fault in Windows or the Guest Additions, not in File Tunnel. Without `--isolated-io`, File Tunnel keeps its files open, and the freeze hasn't been seen. If it happens, power the VM off and start it again. Seen with VirtualBox 7.2.16 and 7.2.20, Guest Additions 7.2.14 and Windows 11 25H2.
