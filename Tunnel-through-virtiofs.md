@@ -30,4 +30,4 @@ If the folder is shared using QEMU's older virtio-9p instead, mount it in the gu
 
 `sudo mount -t 9p -o trans=virtio,version=9p2000.L myshare /mnt/share`
 
-and add `--isolated-io` to the guest's command. Without it, larger transfers can be cut short.
+Then run File Tunnel as above. Versions before 3.5.5 also need `--isolated-io` added to the guest's command. Without it, the tunnel drops after about 10 MB of traffic.

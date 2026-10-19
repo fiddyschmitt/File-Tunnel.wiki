@@ -17,3 +17,8 @@ SMB network shares allow for high performance file tunnels.
 
 
 Now on Host A, connect the client to 127.0.0.1:5000 and it will be forwarded to the remote server.
+
+<br/>
+
+## Notes
+* On a Linux host that mounts the share, use File Tunnel v3.5.5 or later. With kernel 6.12.92, 6.18.34, 7.0.11 or later, earlier versions stall.
