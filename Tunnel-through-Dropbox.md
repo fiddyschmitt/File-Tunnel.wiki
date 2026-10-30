@@ -26,5 +26,6 @@ This command listens for connections on port 5000. When one is received, it is f
 |:---------|:---------|
 | `--app-key` / `--app-secret` | Your Dropbox app's key and secret. |
 | `--refresh-token` | The OAuth2 refresh token from setup. |
+| `--user-agent` | The User-Agent header to send with each request, exactly as given. Some services only accept, or only serve at full speed, the clients they recognise. By default, none is sent. File Tunnel prints the value at start-up, so you can check that your shell didn't strip any quotes from it. |
 
 The credentials can also be supplied via the `FT_DROPBOX_APP_KEY`, `FT_DROPBOX_APP_SECRET` and `FT_DROPBOX_REFRESH_TOKEN` environment variables, to keep them off the command line.

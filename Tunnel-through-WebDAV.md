@@ -17,6 +17,7 @@ This command listens for connections on port 5000. When one is received, it is f
 |:---------|:---------|
 | `--url` | The base URL of the WebDAV folder to tunnel through (required). |
 | `-u` / `-p` | Username and password. Alternatively, set the `FT_WEBDAV_USERNAME` and `FT_WEBDAV_PASSWORD` environment variables to keep them out of the command line and process list. Omit both for servers that allow anonymous access. |
+| `--user-agent` | The User-Agent header to send with each request, exactly as given. Some services only accept, or only serve at full speed, the clients they recognise. By default, none is sent. File Tunnel prints the value at start-up, so you can check that your shell didn't strip any quotes from it. |
 
 ## Notes
 * Authentication uses HTTP Basic, so prefer an `https://` URL - over plain `http://` the credentials travel in cleartext.
